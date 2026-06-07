@@ -13,6 +13,15 @@ router
   .post(isLoggedIn, upload.single("listing[image]"),wrapAsync(listingController.createListing)
    ); 
 
+router.get("/student", async (req, res) => {
+    const listings = await Listing.find({
+        studentFriendly: true,
+    });
+
+    res.render("listings/index", {
+        allListings: listings,
+    });
+});   
        // new ro
 router.get("/new", isLoggedIn, listingController.renderNewForm);
 

@@ -15,6 +15,12 @@ const listingSchema = new Schema({
     price: Number,
     location: String,
     country: String,
+
+    studentFriendly: {
+        type: Boolean,
+        default: false,
+    },
+
     reviews: [
         {
             type: Schema.Types.ObjectId,
