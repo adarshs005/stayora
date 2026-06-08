@@ -21,6 +21,25 @@ const listingSchema = new Schema({
         default: false,
     },
 
+    category: {
+    type: String,
+    enum: [
+      "Trending",
+      "Rooms",
+      "Student",
+      "Cities",
+      "Mountain",
+      "Camping",
+      "Farms",
+      "Luxury",
+      "PG",
+      "Hostel",
+      "Apartment",
+      "Budget"
+    ],
+    default: "Rooms",
+  },
+
     reviews: [
         {
             type: Schema.Types.ObjectId,
@@ -31,6 +50,31 @@ const listingSchema = new Schema({
         type: Schema.Types.ObjectId,
         ref: "User",
     },
+    studentFriendly: {
+    type: Boolean,
+    default: false
+},
+wifi: {
+    type: Boolean,
+    default: false
+},
+studySpace: {
+    type: Boolean,
+    default: false
+},
+mealsIncluded: {
+    type: Boolean,
+    default: false
+},
+nearCollege: {
+    type: Boolean,
+    default: false
+},
+transport: {
+    type: Boolean,
+    default: false
+},
+category: String,
 });
 
 

@@ -64,3 +64,15 @@ module.exports.destroyListing = async (req,res) => {
     req.flash("success", "Listing Deleted!")
     res.redirect("/listings");
 };
+
+module.exports.filterListings = async (req, res) => {
+  let { category } = req.params;
+
+  const listings = await Listing.find({
+    category: category,
+  });
+
+  res.render("listings/index", {
+    allListings: listings,
+  });
+};

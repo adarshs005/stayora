@@ -33,4 +33,9 @@ router.route("/:id")
 //Edit ROute
 router.get("/:id/edit", isLoggedIn, isOwner, wrapAsync(listingController.renderEditFrom));
 
+router.get(
+  "/filter/:category",
+  wrapAsync(listingController.filterListings)
+);
+
 module.exports = router;

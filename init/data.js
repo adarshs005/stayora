@@ -174,7 +174,291 @@ const sampleListings = [
     price: 2200,
     location: "Udaipur",
     country: "India"
-  }
+  },
+
+  {
+  title: "Student PG Near University",
+  description: "Affordable PG with WiFi, study table and meals included.",
+  image: {
+    filename: "listingimage",
+    url: "https://images.unsplash.com/photo-1555854877-bab0e564b8d5"
+  },
+  price: 450,
+  location: "Delhi",
+  country: "India",
+  studentFriendly: true
+},
+{
+  title: "Boys Hostel Room",
+  description: "Shared hostel room for students near engineering college.",
+  image: {
+    filename: "listingimage",
+    url: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85"
+  },
+  price: 350,
+  location: "Bhopal",
+  country: "India",
+  studentFriendly: true
+},
+{
+  title: "Girls PG Accommodation",
+  description: "Safe and secure girls PG with CCTV and WiFi.",
+  image: {
+    filename: "listingimage",
+    url: "https://images.unsplash.com/photo-1484154218962-a197022b5858"
+  },
+  price: 500,
+  location: "Indore",
+  country: "India",
+  studentFriendly: true
+},
+{
+  title: "College Area Rental Room",
+  description: "Private room within walking distance of campus.",
+  image: {
+    filename: "listingimage",
+    url: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85"
+  },
+  price: 600,
+  location: "Pune",
+  country: "India",
+  studentFriendly: true
+},
+{
+  title: "Budget Student Apartment",
+  description: "Low-cost apartment perfect for students and interns.",
+  image: {
+    filename: "listingimage",
+    url: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+  },
+  price: 700,
+  location: "Bangalore",
+  country: "India",
+  studentFriendly: true
+},
+{
+  title: "Student PG Near University",
+  description: "Affordable PG with WiFi and study desk.",
+  image: { filename: "listingimage", url: "https://images.unsplash.com/photo-1555854877-bab0e564b8d5" },
+  price: 450,
+  location: "Indore",
+  country: "India",
+  studentFriendly: true
+},
+{
+  title: "High-Speed WiFi Apartment",
+  description: "Perfect for online classes and remote work.",
+  image: { filename: "listingimage", url: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" },
+  price: 1200,
+  location: "Bangalore",
+  country: "India",
+  wifi: true
+},
+{
+  title: "Quiet Study Room Stay",
+  description: "Dedicated study room and peaceful environment.",
+  image: { filename: "listingimage", url: "https://images.unsplash.com/photo-1497366754035-f200968a6e72" },
+  price: 900,
+  location: "Pune",
+  country: "India",
+  studySpace: true
+},
+{
+  title: "PG With Meals Included",
+  description: "Breakfast and dinner included.",
+  image: { filename: "listingimage", url: "https://images.unsplash.com/photo-1554995207-c18c203602cb" },
+  price: 700,
+  location: "Bhopal",
+  country: "India",
+  mealsIncluded: true
+},
+{
+  title: "Room Opposite Engineering College",
+  description: "Just 2 minutes walk from campus.",
+  image: { filename: "listingimage", url: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267" },
+  price: 800,
+  location: "Jabalpur",
+  country: "India",
+  nearCollege: true
+},
+{
+  title: "Metro Connected Hostel",
+  description: "Metro station and bus stand nearby.",
+  image: { filename: "listingimage", url: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688" },
+  price: 950,
+  location: "Delhi",
+  country: "India",
+  transport: true
+},
+{
+  title: "Riverside Camping Site",
+  description: "Camping tents beside the river.",
+  image: { filename: "listingimage", url: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" },
+  price: 1200,
+  location: "Rishikesh",
+  country: "India",
+  category: "camping"
+},
+{
+  title: "Organic Farm Stay",
+  description: "Experience village life and farming.",
+  image: { filename: "listingimage", url: "https://images.unsplash.com/photo-1505691938895-1758d7feb511" },
+  price: 1400,
+  location: "Nashik",
+  country: "India",
+  category: "farm"
+},
+{
+  title: "Luxury Houseboat",
+  description: "Stay on a beautiful floating houseboat.",
+  image: { filename: "listingimage", url: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e" },
+  price: 3500,
+  location: "Kerala",
+  country: "India",
+  category: "boat"
+},
+{
+  title: "Student PG Near IIT Delhi",
+  description: "Affordable student stay",
+  price: 600,
+  location: "Delhi",
+  country: "India",
+  studentFriendly: true,
+  category: "PG"
+},
+{
+  title: "Student PG Near University",
+  description: "Affordable PG with WiFi and study desk.",
+  image: {
+    filename: "listingimage",
+    url: "https://images.unsplash.com/photo-1555854877-bab0e564b8d5"
+  },
+  price: 450,
+  location: "Indore",
+  country: "India",
+  studentFriendly: true,
+  category: "PG"
+},
+
+{
+  title: "Boys Hostel Near Campus",
+  description: "Walking distance from engineering college.",
+  image: {
+    filename: "listingimage",
+    url: "https://images.unsplash.com/photo-1554995207-c18c203602cb"
+  },
+  price: 500,
+  location: "Bhopal",
+  country: "India",
+  studentFriendly: true,
+  category: "Hostel"
+},
+
+{
+  title: "Girls PG with Meals",
+  description: "Safe accommodation with breakfast and dinner.",
+  image: {
+    filename: "listingimage",
+    url: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85"
+  },
+  price: 700,
+  location: "Pune",
+  country: "India",
+  studentFriendly: true,
+  category: "PG"
+},
+
+{
+  title: "Luxury Penthouse",
+  description: "Premium stay with skyline views.",
+  image: {
+    filename: "listingimage",
+    url: "https://images.unsplash.com/photo-1507089947367-19c1da9775ae"
+  },
+  price: 7000,
+  location: "Bangalore",
+  country: "India",
+  category: "Luxury"
+},
+
+{
+  title: "Mountain View Cabin",
+  description: "Beautiful cabin in the mountains.",
+  image: {
+    filename: "listingimage",
+    url: "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+  },
+  price: 2500,
+  location: "Manali",
+  country: "India",
+  category: "Mountain"
+},
+
+{
+  title: "Riverside Camping Site",
+  description: "Adventure camping near the river.",
+  image: {
+    filename: "listingimage",
+    url: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+  },
+  price: 1200,
+  location: "Rishikesh",
+  country: "India",
+  category: "Camping"
+},
+
+{
+  title: "Organic Farm Stay",
+  description: "Experience life on a real farm.",
+  image: {
+    filename: "listingimage",
+    url: "https://images.unsplash.com/photo-1505691938895-1758d7feb511"
+  },
+  price: 1400,
+  location: "Nashik",
+  country: "India",
+  category: "Farms"
+},
+
+{
+  title: "Budget Student Room",
+  description: "Perfect for students on a budget.",
+  image: {
+    filename: "listingimage",
+    url: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+  },
+  price: 350,
+  location: "Jabalpur",
+  country: "India",
+  studentFriendly: true,
+  category: "Budget"
+},
+
+{
+  title: "Modern City Apartment",
+  description: "Fully furnished apartment in city center.",
+  image: {
+    filename: "listingimage",
+    url: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688"
+  },
+  price: 2800,
+  location: "Mumbai",
+  country: "India",
+  category: "Apartment"
+},
+
+{
+  title: "Lake View Luxury Villa",
+  description: "Luxury villa overlooking the lake.",
+  image: {
+    filename: "listingimage",
+    url: "https://images.unsplash.com/photo-1568605114967-8130f3a36994"
+  },
+  price: 5500,
+  location: "Udaipur",
+  country: "India",
+  category: "Luxury"
+}
 ];
 
 module.exports = { data: sampleListings };

@@ -1,117 +1,168 @@
 <% layout("/layouts/boilerplate") %>
 
 <style>
-  #filters {
-    display: flex;
-    flex-wrap: nowrap;
-    align-items: center;
-    overflow-x: auto;
-  }
+  #filters{
+  display:flex;
+  align-items:center;
+  gap:1rem;
+  overflow-x:auto;
+  flex-wrap:nowrap;
+}
 
-  .filter {
-    text-align: center;
-    margin-right: 2rem;
-    margin-top: 2rem;
-    opacity: 0.7;
-  }
+#filters::-webkit-scrollbar{
+  display:none;
+}
+
+.filter-link{
+  text-decoration:none;
+  color:#555;
+}
+
+.filter-link:hover{
+  color:#42bffe;
+}
+
+.filter{
+  text-align:center;
+  margin-right:2rem;
+  margin-top:1.5rem;
+  opacity:0.75;
+  transition:all 0.3s ease;
+}
+
 
   .filter:hover {
-    opacity: 1;
-    cursor: pointer;
+  opacity:1;
+  transform:translateY(-3px);
+  cursor:pointer;
   }
 
-  .filter p {
-    font-size: 0.8rem;
-  }
+  .filter i{
+  font-size:1.3rem;
+}
+
+  .filter p{
+  font-size:0.85rem;
+  margin-top:0.4rem;
+}
+
 
   .tax-info {
     display: none;
   }
 
-  .tax-toggle {
-    border: 1px solid black;
-    border-radius: 1rem;
-    height: 3.25rem;
-    padding: 1rem;
-    margin-left: auto;
-    display: flex;
-    align-items: center;
-    min-width: 250px;
-    white-space: nowrap;
-  }
+  .tax-toggle{
+  border:1px solid #ddd;
+  border-radius:20px;
+  padding:10px 16px;
+  margin-left:1rem;
+  margin-top:1rem;
+  display:flex;
+  align-items:center;
+  white-space:nowrap;
+  height:50px;
+}
 </style>
 
 <div id="filters">
-  <div class="filter">
-    <div><i class="fa-solid fa-fire-burner"></i></div>
-    <p>Trending</p>
-  </div>
 
-  <div class="filter">
-    <div><i class="fa-solid fa-bed"></i></div>
-    <p>Rooms</p>
-  </div>
-
-  <div class="filter">
-    <div><i class="fa-solid fa-fire-burner"></i></div>
-    <p>Trending</p>
-  </div>
-
-  <div class="filter">
-    <div><i class="fa-solid fa-bed"></i></div>
-    <p>Rooms</p>
-  </div>
-
-  <div class="filter">
-    <div><i class="fa-solid fa-mountain-city"></i></div>
-    <p>Iconic Cities</p>
-  </div>
-
-  <div class="filter">
-    <div><i class="fa-solid fa-mountain-sun"></i></div>
-    <p>Mountain</p>
-  </div>
-
-  <div class="filter">
-    <div><i class="fa-brands fa-fort-awesome"></i></div>
-    <p>Castles</p>
-  </div>
-
-  <div class="filter">
-    <div><i class="fa-solid fa-person-skiing-nordic"></i></div>
-    <p>Arctic</p>
-  </div>
-
-  <div class="filter">
-    <div><i class="fa-solid fa-caravan"></i></div>
-    <p>Camping</p>
-  </div>
-
-  <div class="filter">
-    <div><i class="fa-solid fa-seedling"></i></div>
-    <p>Farms</p>
-  </div>
-
-  <div class="filter">
-    <div><i class="fa-solid fa-landmark-dome"></i></div>
-    <p>Domes</p>
-  </div>
-
-  <div class="filter">
-    <div><i class="fa-solid fa-sailboat"></i></div>
-    <p>Boats</p>
-  </div>
-
-  <div class="tax-toggle">
-    <div class="form-check-reverse form-switch">
-      <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
-      <label class="form-check-label" for="flexSwitchCheckDefault">
-        Display total after taxes
-      </label>
+  <a href="/listings/filter/Trending" class="filter-link">
+    <div class="filter">
+      <i class="fa-solid fa-fire"></i>
+      <p>Trending</p>
     </div>
-  </div>
-</div>
+  </a>
 
+  <a href="/listings/filter/Rooms" class="filter-link">
+    <div class="filter">
+      <i class="fa-solid fa-bed"></i>
+      <p>Rooms</p>
+    </div>
+  </a>
+
+  <a href="/listings/student" class="filter-link">
+    <div class="filter">
+      <i class="fa-solid fa-graduation-cap"></i>
+      <p>Student</p>
+    </div>
+  </a>
+
+  <a href="/listings/filter/Cities" class="filter-link">
+    <div class="filter">
+      <i class="fa-solid fa-city"></i>
+      <p>Cities</p>
+    </div>
+  </a>
+
+  <a href="/listings/filter/Mountain" class="filter-link">
+    <div class="filter">
+      <i class="fa-solid fa-mountain"></i>
+      <p>Mountain</p>
+    </div>
+  </a>
+
+  <a href="/listings/filter/Camping" class="filter-link">
+    <div class="filter">
+      <i class="fa-solid fa-campground"></i>
+      <p>Camping</p>
+    </div>
+  </a>
+
+  <a href="/listings/filter/Farms" class="filter-link">
+    <div class="filter">
+      <i class="fa-solid fa-seedling"></i>
+      <p>Farms</p>
+    </div>
+  </a>
+
+  <a href="/listings/filter/Luxury" class="filter-link">
+    <div class="filter">
+      <i class="fa-solid fa-gem"></i>
+      <p>Luxury</p>
+    </div>
+  </a>
+
+  <a href="/listings/filter/PG" class="filter-link">
+    <div class="filter">
+      <i class="fa-solid fa-building"></i>
+      <p>PG</p>
+    </div>
+  </a>
+
+  <a href="/listings/filter/Hostel" class="filter-link">
+    <div class="filter">
+      <i class="fa-solid fa-hotel"></i>
+      <p>Hostels</p>
+    </div>
+  </a>
+
+  <a href="/listings/filter/Apartment" class="filter-link">
+    <div class="filter">
+      <i class="fa-solid fa-house"></i>
+      <p>Apartments</p>
+    </div>
+  </a>
+
+  <a href="/listings/filter/Budget" class="filter-link">
+    <div class="filter">
+      <i class="fa-solid fa-wallet"></i>
+      <p>Budget</p>
+    </div>
+  </a>
+
+<div class="tax-toggle">
+  <div class="form-check-reverse form-switch">
+    <input class="form-check-input" type="checkbox"
+      role="switch"
+      id="flexSwitchCheckDefault">
+    <label class="form-check-label"
+      for="flexSwitchCheckDefault">
+      Display total after taxes
+    </label>
+  </div>
+</div>  
+</div>
+</div>
 <div class="row row-cols-lg-3 row-cols-md-2 row-cols-sm-1 mt-3">
   <% for(let listing of allListings){ %>
     <a href="/listings/<%= listing._id %>" class="listing-link">
